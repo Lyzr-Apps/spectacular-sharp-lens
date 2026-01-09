@@ -1,0 +1,124 @@
+{
+  "agent_name": "Patient Assessment Agent",
+  "agent_id": "696129a05e0239738a839291",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes patient data and clinical documentation to evaluate medical necessity and appropriateness of care",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "patient_summary": {
+        "demographics": "string",
+        "primary_diagnosis": "string",
+        "secondary_diagnoses": [
+          "any"
+        ]
+      },
+      "treatment_history": {
+        "prior_treatments": [
+          "string"
+        ],
+        "current_medications": [
+          "string"
+        ],
+        "relevant_procedures": [
+          "any"
+        ]
+      },
+      "medical_necessity_assessment": "string",
+      "appropriateness_of_care": "string",
+      "risk_factors": [
+        "string"
+      ],
+      "clinical_findings": "string",
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "patient_summary": {
+        "demographics": "45-year-old male",
+        "primary_diagnosis": "M54.5 Low back pain",
+        "secondary_diagnoses": []
+      },
+      "treatment_history": {
+        "prior_treatments": [
+          "NSAIDs",
+          "rest"
+        ],
+        "current_medications": [
+          "NSAIDs"
+        ],
+        "relevant_procedures": []
+      },
+      "medical_necessity_assessment": "necessary",
+      "appropriateness_of_care": "appropriate",
+      "risk_factors": [
+        "Chronic pain (6 months)",
+        "Limited range of motion",
+        "Muscle spasms",
+        "Failure of conservative therapy (NSAIDs, rest)"
+      ],
+      "clinical_findings": "Physical exam confirms chronic low back pain with limited range of motion and muscle spasms. No contraindications documented.",
+      "recommendations": [
+        "Consider escalation to physical therapy or referral to pain management.",
+        "Evaluate for other causes of chronic pain if not already done.",
+        "Monitor and document patient response to escalated therapy.",
+        "Continue to assess for red flag symptoms such as neurological deficits, unexplained weight loss, or history of cancer."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Patient Assessment Agent",
+      "timestamp": "2024-06-19T22:11:37Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T16:18:09.457082",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "patient_summary": {
+        "demographics": "45-year-old male",
+        "primary_diagnosis": "M54.5 Low back pain",
+        "secondary_diagnoses": []
+      },
+      "treatment_history": {
+        "prior_treatments": [
+          "NSAIDs",
+          "rest"
+        ],
+        "current_medications": [
+          "NSAIDs"
+        ],
+        "relevant_procedures": []
+      },
+      "medical_necessity_assessment": "necessary",
+      "appropriateness_of_care": "appropriate",
+      "risk_factors": [
+        "Chronic pain (6 months)",
+        "Limited range of motion",
+        "Muscle spasms",
+        "Failure of conservative therapy (NSAIDs, rest)"
+      ],
+      "clinical_findings": "Physical exam confirms chronic low back pain with limited range of motion and muscle spasms. No contraindications documented.",
+      "recommendations": [
+        "Consider escalation to physical therapy or referral to pain management.",
+        "Evaluate for other causes of chronic pain if not already done.",
+        "Monitor and document patient response to escalated therapy.",
+        "Continue to assess for red flag symptoms such as neurological deficits, unexplained weight loss, or history of cancer."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Patient Assessment Agent",
+      "timestamp": "2024-06-19T22:11:37Z"
+    }
+  },
+  "test_passed": true
+}

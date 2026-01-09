@@ -1,0 +1,46 @@
+{
+  "agent_name": "Authorization Agent",
+  "agent_id": "696129b45e0239738a839298",
+  "test_message": "Requested Service: Physical Therapy 12 sessions, Diagnosis: M54.5, Clinical Support: 6-month chronic pain with failed conservative treatment, Guidelines Assessment: Meets medical necessity criteria, Patient Assessment: Appropriate candidate for PT",
+  "expected_purpose": "recommendation",
+  "timestamp": "2026-01-09T16:18:14.778662",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "authorization_decision": "approved",
+      "decision_rationale": "The requested physical therapy for 12 sessions is supported by chronic low back pain (ICD-10: M54.5) with symptoms persisting over 6 months and documented failure of conservative management. The clinical review finds the service meets medical necessity criteria and the patient is an appropriate candidate for PT.",
+      "prior_auth_required": true,
+      "authorization_criteria": {
+        "criteria_met": [
+          "Documented diagnosis of chronic low back pain (M54.5)",
+          "Symptoms persistent for at least 6 months",
+          "Failure of conservative treatment measures",
+          "Clinical assessment supports physical therapy as next step",
+          "Meets medical necessity guidelines for skilled PT"
+        ],
+        "criteria_not_met": [],
+        "missing_documentation": []
+      },
+      "appeal_pathway": {
+        "appeal_available": true,
+        "appeal_deadline": "30 days from denial notice if applicable",
+        "appeal_instructions": "If you wish to appeal this determination, submit a written appeal with supporting clinical documentation through the member portal or fax, following instructions provided in the denial letter."
+      },
+      "additional_requirements": [
+        "Progress note submission after the 6th session recommended to document patient improvement."
+      ],
+      "estimated_processing_time": "1-2 business days",
+      "recommendations": [
+        "Monitor patient progress after 6 sessions",
+        "Submit supporting documentation if requesting additional sessions"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Authorization Agent",
+      "timestamp": "2024-06-15T15:27:56Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"authorization_decision\": \"approved\",\n    \"decision_rationale\": \"The requested physical therapy for 12 sessions is supported by chronic low back pain (ICD-10: M54.5) with symptoms persisting over 6 months and documented failure of conservative management. The clinical review finds the service meets medical necessity criteria and the patient is an appropriate candidate for PT.\",\n    \"prior_auth_required\": true,\n    \"authorization_criteria\": {\n      \"criteria_met\": [\n        \"Documented diagnosis of chronic low back pain (M54.5)\",\n        \"Symptoms persistent for at least 6 months\",\n        \"Failure of conservative treatment measures\",\n        \"Clinical assessment supports physical therapy as next step\",\n        \"Meets medical necessity guidelines for skilled PT\"\n      ],\n      \"criteria_not_met\": [],\n      \"missing_documentation\": []\n    },\n    \"appeal_pathway\": {\n      \"appeal_available\": true,\n      \"appeal_deadline\": \"30 days from denial notice if applicable\",\n      \"appeal_instructions\": \"If you wish to appeal this determination, submit a written appeal with supporting clinical documentation through the member portal or fax, following instructions provided in the denial letter.\"\n    },\n    \"additional_requirements\": [\n      \"Progress note submission after the 6th session recommended to document patient improvement.\"\n    ],\n    \"estimated_processing_time\": \"1-2 business days\",\n    \"recommendations\": [\n      \"Monitor patient progress after 6 sessions\",\n      \"Submit supporting documentation if requesting additional sessions\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Authorization Agent\",\n    \"timestamp\": \"2024-06-15T15:27:56Z\"\n  }\n}"
+}

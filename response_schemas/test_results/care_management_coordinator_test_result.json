@@ -1,0 +1,48 @@
+{
+  "agent_name": "Care Management Coordinator",
+  "agent_id": "696129dfc57d451439d4c32d",
+  "test_message": "Patient: John Doe, Age 45, Diagnosis: ICD-10 M54.5 (Low back pain), Requested Service: Physical Therapy 12 sessions, Clinical Notes: Patient reports chronic lower back pain for 6 months, failed conservative treatment with NSAIDs and rest. Physical exam shows limited range of motion and muscle spasms. No red flags present.",
+  "expected_purpose": "manager",
+  "timestamp": "2026-01-09T16:17:55.284250",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "case_id": "JohnDoe-M54.5-20240621",
+      "overall_decision": "approved",
+      "decision_summary": "The request for 12 physical therapy sessions for chronic low back pain (ICD-10 M54.5) has been APPROVED. Case meets clinical guidelines, medical necessity, and prior authorization requirements: conservative therapies failed, symptoms persist, no red flags present, and proposed therapy aligns with professional and payer recommendations. Next review to follow completion of 12 sessions, based on patient response and updated clinical documentation.",
+      "clinical_guidelines_findings": {
+        "guideline_compliance": "compliant",
+        "medical_necessity": "Clinical and coverage guidelines from APTA, ACP, and payer policies support 12 sessions of PT after failed conservative measures for chronic low back pain >3 months. No red flags or exclusions present."
+      },
+      "patient_assessment_findings": {
+        "medical_necessity": "Medical necessity confirmed: 6 months persistent pain, failed conservative therapies (NSAIDs, rest), limited ROM, muscle spasms, no concerning features.",
+        "appropriateness": "Initiating 12 sessions of PT is appropriate to improve function and pain control; care plan aligns with best practices."
+      },
+      "authorization_findings": {
+        "decision": "approved",
+        "rationale": "Meets all prior authorization criteria: clinical indications, failed conservative treatment, documented impairment, no red flags. Approval granted for 12 sessions. Continued authorization will require reassessment and submission of updated clinical information if further therapy is needed."
+      },
+      "aggregated_recommendations": [
+        "Proceed with the authorized 12 PT sessions.",
+        "Monitor patient progress and reassess after completion.",
+        "Submit updated clinical documentation if additional sessions become necessary.",
+        "Continue to monitor for any emerging red flag symptoms."
+      ],
+      "next_steps": [
+        "Notify provider of approval decision.",
+        "Review patient response post-intervention to determine the need for further treatment.",
+        "Ensure documentation of functional progress is submitted if requesting additional PT sessions."
+      ],
+      "notifications_sent": [
+        "Email notification sent to provider@example.com: Physical Therapy for John Doe approved for 12 sessions."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Care Management Coordinator",
+      "timestamp": "2024-06-21T20:11:15Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"case_id\": \"JohnDoe-M54.5-20240621\",\n    \"overall_decision\": \"approved\",\n    \"decision_summary\": \"The request for 12 physical therapy sessions for chronic low back pain (ICD-10 M54.5) has been APPROVED. Case meets clinical guidelines, medical necessity, and prior authorization requirements: conservative therapies failed, symptoms persist, no red flags present, and proposed therapy aligns with professional and payer recommendations. Next review to follow completion of 12 sessions, based on patient response and updated clinical documentation.\",\n    \"clinical_guidelines_findings\": {\n      \"guideline_compliance\": \"compliant\",\n      \"medical_necessity\": \"Clinical and coverage guidelines from APTA, ACP, and payer policies support 12 sessions of PT after failed conservative measures for chronic low back pain >3 months. No red flags or exclusions present.\"\n    },\n    \"patient_assessment_findings\": {\n      \"medical_necessity\": \"Medical necessity confirmed: 6 months persistent pain, failed conservative therapies (NSAIDs, rest), limited ROM, muscle spasms, no concerning features.\",\n      \"appropriateness\": \"Initiating 12 sessions of PT is appropriate to improve function and pain control; care plan aligns with best practices.\"\n    },\n    \"authorization_findings\": {\n      \"decision\": \"approved\",\n      \"rationale\": \"Meets all prior authorization criteria: clinical indications, failed conservative treatment, documented impairment, no red flags. Approval granted for 12 sessions. Continued authorization will require reassessment and submission of updated clinical information if further therapy is needed.\"\n    },\n    \"aggregated_recommendations\": [\n      \"Proceed with the authorized 12 PT sessions.\",\n      \"Monitor patient progress and reassess after completion.\",\n      \"Submit updated clinical documentation if additional sessions become necessary.\",\n      \"Continue to monitor for any emerging red flag symptoms.\"\n    ],\n    \"next_steps\": [\n      \"Notify provider of approval decision.\",\n      \"Review patient response post-intervention to determine the need for further treatment.\",\n      \"Ensure documentation of functional progress is submitted if requesting additional PT sessions.\"\n    ],\n    \"notifications_sent\": [\n      \"Email notification sent to provider@example.com: Physical Therapy for John Doe approved for 12 sessions.\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Care Management Coordinator\",\n    \"timestamp\": \"2024-06-21T20:11:15Z\"\n  }\n}"
+}

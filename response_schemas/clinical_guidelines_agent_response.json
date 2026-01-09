@@ -1,0 +1,101 @@
+{
+  "agent_name": "Clinical Guidelines Agent",
+  "agent_id": "6961298ac57d451439d4c302",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes clinical protocols and guidelines to determine medical necessity and guideline compliance for requested services",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "guideline_compliance": "string",
+      "applicable_guidelines": [
+        {
+          "guideline_name": "string",
+          "reference_id": "string",
+          "criteria_met": "boolean",
+          "notes": "string"
+        }
+      ],
+      "medical_necessity_determination": "string",
+      "coverage_policy_reference": "string",
+      "evidence_level": "string",
+      "supporting_rationale": "string",
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "guideline_compliance": "compliant",
+      "applicable_guidelines": [
+        {
+          "guideline_name": "American Physical Therapy Association (APTA) Clinical Practice Guideline for Low Back Pain",
+          "reference_id": "APTA-LBP-2012",
+          "criteria_met": true,
+          "notes": "Recommends physical therapy interventions for patients with chronic low back pain who have failed initial conservative management."
+        },
+        {
+          "guideline_name": "National Institute for Health and Care Excellence (NICE) Guideline NG59: Low back pain and sciatica in over 16s",
+          "reference_id": "NICE-NG59-2016",
+          "criteria_met": true,
+          "notes": "Supports up to 12 sessions of physical therapy for persistent non-specific low back pain unresponsive to self-management and pharmacologic interventions."
+        }
+      ],
+      "medical_necessity_determination": "medically_necessary",
+      "coverage_policy_reference": "Commercial Insurer Policy #PT-LBP-006",
+      "evidence_level": "high",
+      "supporting_rationale": "The patient presents with chronic low back pain lasting more than 6 months following failed conservative treatment approaches. Both APTA and NICE guidelines support initiating structured physical therapy interventions for this population, specifically allowing for 12-session regimens. High-level evidence demonstrates improved functional outcomes and pain reduction with guideline-adherent physical therapy protocols in chronic low back pain.",
+      "recommendations": [
+        "Proceed with 12 sessions of physical therapy focused on graded activity and individualized exercise prescription.",
+        "Monitor functional progress and pain reduction throughout the course of therapy.",
+        "Reassess at completion to determine ongoing needs or referral for alternative interventions if inadequate response."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Clinical Guidelines Agent",
+      "timestamp": "2024-06-13T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T16:18:04.320236",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "guideline_compliance": "compliant",
+      "applicable_guidelines": [
+        {
+          "guideline_name": "American Physical Therapy Association (APTA) Clinical Practice Guideline for Low Back Pain",
+          "reference_id": "APTA-LBP-2012",
+          "criteria_met": true,
+          "notes": "Recommends physical therapy interventions for patients with chronic low back pain who have failed initial conservative management."
+        },
+        {
+          "guideline_name": "National Institute for Health and Care Excellence (NICE) Guideline NG59: Low back pain and sciatica in over 16s",
+          "reference_id": "NICE-NG59-2016",
+          "criteria_met": true,
+          "notes": "Supports up to 12 sessions of physical therapy for persistent non-specific low back pain unresponsive to self-management and pharmacologic interventions."
+        }
+      ],
+      "medical_necessity_determination": "medically_necessary",
+      "coverage_policy_reference": "Commercial Insurer Policy #PT-LBP-006",
+      "evidence_level": "high",
+      "supporting_rationale": "The patient presents with chronic low back pain lasting more than 6 months following failed conservative treatment approaches. Both APTA and NICE guidelines support initiating structured physical therapy interventions for this population, specifically allowing for 12-session regimens. High-level evidence demonstrates improved functional outcomes and pain reduction with guideline-adherent physical therapy protocols in chronic low back pain.",
+      "recommendations": [
+        "Proceed with 12 sessions of physical therapy focused on graded activity and individualized exercise prescription.",
+        "Monitor functional progress and pain reduction throughout the course of therapy.",
+        "Reassess at completion to determine ongoing needs or referral for alternative interventions if inadequate response."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Clinical Guidelines Agent",
+      "timestamp": "2024-06-13T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}
